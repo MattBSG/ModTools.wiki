@@ -21,7 +21,7 @@
 * `!!mute`: Adds a user to the "Muted" role (if made). Usage: `!!mute [+ or -] @[User] [time (blank for ∞) "[reason]"]`
 * `!!slowmode`: Make users only able to talk every _ seconds in a channel. Usage: `!!slowmode #[channel] [time between msgs] "[reason]"`    0 to turn off
 * `!!ignore`: Ignore a channel from checks. Usage: `!!ignore [+ or -] #[channel] "[reason]"`
-* `!!serverlog`: Sets a log for server interactions. Usage: `!!serverlog [set true false] [if set; #channel] "[reason]"
+* `!!serverlog`: Sets a log for server interactions. Usage: `!!serverlog [set true false] [if set; #channel] "[reason]"`
 * `!!modlog`: Records moderator actions. Usage: `!!modlog [set true false] [if set; #channel] "[reason]"`
 * `!!ratelimit`: Limits the amount of messages per second. Usage: `!!ratelimit [true false] "[reason]"
 * `!!dupeletters`: Limits duplicating letters. Usage: `!!dupeletters [true false] "[reason]"
@@ -33,6 +33,6 @@
 * `!!dropdeadbeats`: Leave all servers that have not registered their bot
 * `!!servers`: List all servers the bot is on
 * `!!blserver`: Blacklists a server from the bot joining. Usage: `!!blserver [server ID]`
-* `!!globalban`: Bans a specified user on all servers the bot is present on; **USE CAUTION WITH THIS**. Usage: `!!globalban [userID] [reason (no quotation marks)]
+* `!!globalban`: Bans a specified user on all servers the bot is present on; **USE CAUTION WITH THIS**. Usage: `!!globalban [userID] [reason (no quotation marks)]`
 * `!!shutdown`: Power off the bot. Will need to be restarted from SSH
 * `!!remind`: Send a reminder message to all servers who have not registered
