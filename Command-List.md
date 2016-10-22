@@ -23,10 +23,10 @@
 * `!!ignore`: Ignore a channel from checks. Usage: `!!ignore [+ or -] #[channel] "[reason]"`
 * `!!serverlog`: Sets a log for server interactions. Usage: `!!serverlog [set true false] [if set; #channel] "[reason]"`
 * `!!modlog`: Records moderator actions. Usage: `!!modlog [set true false] [if set; #channel] "[reason]"`
-* `!!ratelimit`: Limits the amount of messages per second. Usage: `!!ratelimit [true false] "[reason]"
-* `!!dupeletters`: Limits duplicating letters. Usage: `!!dupeletters [true false] "[reason]"
-* `!!dupemessages`: Limits duplicating messages. Usage: `!!dupemessages [true false] "[reason]"
-* `!!twitchemotes`: Limits using twitch emotes. Usage: `!!twitchemotes [true false] "[reason]"
+* `!!ratelimit`: Limits the amount of messages per second. Usage: `!!ratelimit [true false] "[reason]"`
+* `!!dupeletters`: Limits duplicating letters. Usage: `!!dupeletters [true false] "[reason]"`
+* `!!dupemessages`: Limits duplicating messages. Usage: `!!dupemessages [true false] "[reason]"`
+* `!!twitchemotes`: Limits using twitch emotes. Usage: `!!twitchemotes [true false] "[reason]"`
 
 
 ## Commands for bot owner
