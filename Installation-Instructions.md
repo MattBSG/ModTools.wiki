@@ -75,6 +75,7 @@ Navigate to your bot's directory and find `/config/options.txt`. It should look 
 
 Replace `YOURBOTTOKEN` with the token you just got, and put your discord userid in replace of `YOURUSERID`. You can find your userid by mentioning yourself in any chat, and adding a backslash (\) in front of the @. For example: `\@BillyBob#1234` will output something like `\@<12345678901234567>` in which case `12345678901234567` would be what you put in OwnerID
 
+Go to the bot's main directory again, and goto `automod/bot.py` and open it with a code editor. Go to lines 2422, 2431, and 2592 and change the botid (`237760867968614402`) to your bot's id. You can find your bot's id at [the application page](https://discordapp.com/developers/applications/me) by clicking on the bot app there, then copying the "Client ID".
 
 ### Starting the bot
 AutoMod being a moderation bot means that it should run constantly without the need for keeping the session open in your SSH client. So I will be using screen since it is easy, and comes installed with ubuntu already.
