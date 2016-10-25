@@ -1,6 +1,6 @@
 # This has **only** been tested to work on Ubuntu 14.04 LTS x64.
 ## Absolutely no support is given for using this repository, and you use it at your own risk
-
+There is an autoinstaller for AutoMod. Only use the manual installation instructions if you are unable to do it automatically; or you really don't give a shit about shaving 5-10 minutes off by having a script do it for you, but your choice.
 
 
 ### Installation:
@@ -42,9 +42,8 @@ Make sure that you replace * with the correct name. You can press tab to autocom
 
 Next we need to clone the repository into the working directory and move into it to work
 
-    cd ~
-    git clone https://github.com/MattBSG/ModTools.git ModTools -b master
-    cd ModTools
+    git clone https://github.com/MattBSG/ModTools.git ~/ModTools -b master
+    cd ~/ModTools
 
 ### Setting up the bot config
 So now that we are this far, we need a bot account for ModTools to log into.
@@ -62,7 +61,7 @@ Now we need to get the token, click reveal token, then copy the entire string. W
 
 
 
-Navigate to your bot's directory and find `/config/options.txt`. It should look like this:
+Navigate to your bot's directory and find `/config/options.txt`. **It should be empty**. Copy the following into it and replace `YOURBOTTOKEN` with the token you just got, and put your discord userid in replace of `YOURUSERID`. You can find your userid by mentioning yourself in any chat, and adding a backslash (\) in front of the @. For example: `\@BillyBob#1234` will output something like `\@<12345678901234567>` in which case `12345678901234567` would be what you put in OwnerID. Change `!!` to the prefix you want for commands:
 
     [Credentials]
     Token = YOURBOTTOKEN
@@ -72,16 +71,15 @@ Navigate to your bot's directory and find `/config/options.txt`. It should look 
 
     [Chat]
     CommandPrefix = !!
+Go to the bot's main directory again, and goto `automod/constants.py` and open it with a code editor. add the following line to a new line the top of the file, replacing `YOURBOTUSER` to the bot's user id. You can find your bot's id at [the application page](https://discordapp.com/developers/applications/me) by clicking on the bot app there, then copying the "Client ID".
 
-Replace `YOURBOTTOKEN` with the token you just got, and put your discord userid in replace of `YOURUSERID`. You can find your userid by mentioning yourself in any chat, and adding a backslash (\) in front of the @. For example: `\@BillyBob#1234` will output something like `\@<12345678901234567>` in which case `12345678901234567` would be what you put in OwnerID
-
-Go to the bot's main directory again, and goto `automod/bot.py` and open it with a code editor. Go to lines 2422, 2431, and 2592 and change the botid (`237760867968614402`) to your bot's id. You can find your bot's id at [the application page](https://discordapp.com/developers/applications/me) by clicking on the bot app there, then copying the "Client ID".
+    BOT_USER_ACCOUNT = YOURBOTUSER
 
 ### Starting the bot
 AutoMod being a moderation bot means that it should run constantly without the need for keeping the session open in your SSH client. So I will be using screen since it is easy, and comes installed with ubuntu already.
 
 
-First things first, we need to make a screen for the bot to run in
+First things first, we need to make a screen for the bot to run in otherwise it will turn off when you exit SSH
 
     screen -S "modtools"
 
