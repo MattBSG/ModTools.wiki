@@ -21,7 +21,6 @@ Now that we have the required dependencies to continue, we need to install the p
     pip install aiohttp
     pip install fuzzywuzzy
     pip install aiofiles
-    pip install python-Levenshtein
     pip install Pillow
     python3.5 -m pip install -U discord.py
 Python-slugify is a bit of a pain to install, so here we go:
