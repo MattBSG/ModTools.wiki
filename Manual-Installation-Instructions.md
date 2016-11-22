@@ -1,4 +1,4 @@
-# This has **only** been tested to work on Ubuntu 14.04 and 12.04 LTS x64.
+# This has **only** been tested to work on Ubuntu 12.04, 14.04, 16.04, and 16.10 LTS x64.
 ## Absolutely no support is given for using this repository, and you use it at your own risk
 There is an autoinstaller for AutoMod. Only use the manual installation instructions if you are unable to do it automatically; or you really don't give a shit about shaving 5-10 minutes off by having a script do it for you, but your choice.
 
