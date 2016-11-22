@@ -7,7 +7,7 @@
 
 First off, we need to get the repository from github:
 
-    apt-get install git
+    apt-get install git -y
     git clone https://github.com/MattBSG/ModTools.git ~/ModTools -b master
 Awesome, so now that that is done, we need to run the installer:
 
