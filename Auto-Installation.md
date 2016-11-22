@@ -1,4 +1,4 @@
-# This has **only** been tested to work on Ubuntu 14.04 LTS x64.
+# This has **only** been tested to work on Ubuntu 14.04 and 12.04 LTS x64.
 ## Absolutely no support is given for using this repository, and you use it at your own risk
 
 
