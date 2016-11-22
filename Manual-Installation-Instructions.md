@@ -15,7 +15,7 @@ Lets get everything ready to go for the modules:
 
     sudo apt-get install git python3.5 python3.5-dev unzip zlib1g-dev libjpeg8-dev -y
     wget https://bootstrap.pypa.io/get-pip.py
-    sudo python3.5 get-pip.py    
+    sudo python3.5 get-pip.py 
 Now that we have the required dependencies to continue, we need to install the python modules AutoMod needs to run:
 
     pip install aiohttp
