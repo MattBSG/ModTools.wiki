@@ -43,7 +43,7 @@ Next we need to clone the repository into the working directory and move into it
     git clone https://github.com/MattBSG/ModTools.git ~/ModTools -b master
     cd ~/ModTools
     rm -rfv python-slugify
-Information on configuring your bot can be found on the[configuration page](https://github.com/MattBSG/ModTools/wiki/Configuration).
+Information on configuring your bot can be found on the [configuration page](https://github.com/MattBSG/ModTools/wiki/Configuration).
 ### Starting the bot
 AutoMod being a moderation bot means that it should run constantly without the need for keeping the session open in your SSH client. So I will be using screen since it is easy, and comes installed with ubuntu already.
 
