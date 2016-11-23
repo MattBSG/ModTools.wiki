@@ -31,7 +31,6 @@ Python-slugify is a bit of a pain to install, so here we go:
     cd python-slugify
     python3.5 setup.py install
     wget https://github.com/un33k/python-slugify/zipball/master
-    cd python-slugify
     unzip master
 Make sure that you replace * with the correct name. You can press tab to autocomplete in most SSH clients
 
