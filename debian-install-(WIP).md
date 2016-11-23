@@ -13,8 +13,7 @@
     pip3.5 install Pillow
     python3.5 -m pip install -U discord.py
 
-If your using this guide before I finish it, see the following:
-[Configuring the bot](https://github.com/MattBSG/ModTools/wiki/Configuration)
-[Starting the bot](https://github.com/MattBSG/ModTools/wiki/Manual-Installation-Instructions#starting-the-bot)
+If your using this guide before I finish it, see:
+[Configuring the bot](https://github.com/MattBSG/ModTools/wiki/Configuration) and [Starting the bot](https://github.com/MattBSG/ModTools/wiki/Manual-Installation-Instructions#starting-the-bot)
 
 Otherwise, the command should work. _I've only tested on_ Debian 8.6 x64
