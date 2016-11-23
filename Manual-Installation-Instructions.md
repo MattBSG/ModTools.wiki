@@ -42,6 +42,7 @@ Next we need to clone the repository into the working directory and move into it
 
     git clone https://github.com/MattBSG/ModTools.git ~/ModTools -b master
     cd ~/ModTools
+    rm -rfv python-slugify
 
 ### Setting up the bot config
 So now that we are this far, we need a bot account for ModTools to log into.
