@@ -23,20 +23,8 @@ Now that we have the required dependencies to continue, we need to install the p
     pip install aiofiles
     pip install Pillow
     python3.5 -m pip install -U discord.py
-Python-slugify is a bit of a pain to install, so here we go:
-
     easy_install python-slugify
-    pip install python-slugify
-    git clone http://github.com/un33k/python-slugify
-    cd python-slugify
-    python3.5 setup.py install
-    wget https://github.com/un33k/python-slugify/zipball/master
-    unzip master
-Make sure that you replace * with the correct name. You can press tab to autocomplete in most SSH clients
 
-    cd un33k-python-slugify-*
-    python3.5 setup.py install
-    
 
 Next we need to clone the repository into the working directory and move into it to work
 
