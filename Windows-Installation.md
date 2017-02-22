@@ -12,7 +12,7 @@ https://www.python.org/ftp/python/3.5.3/python-3.5.3-amd64.exe
 32 bit:
 https://www.python.org/ftp/python/3.5.3/python-3.5.3.exe
 
-*When you install, you need to install it for all users, and add to path. [Gif](http://mattbsg.xyz/i/8g535S6E7u1.gif)
+*When you install, you need to install it for all users, and add to path. Use 'Custom Installation' to set these proper. [Instructional Gif](http://mattbsg.xyz/i/8g535S6E7u1.gif)
 
 
 ### Next you need to install .net framework and Visual Studio 2015 C++ build tools from Microsoft (.net is a dependency of C++ build tools and needs to be installed first)
