@@ -13,7 +13,7 @@ Now we need to get the token, click reveal token, then copy the entire string. W
 ![](http://i.imgur.com/3fEPoCI.png)
 
 
-
+### Owner ID
 Navigate to your bot's directory and find `/config/options.txt`. **It should be empty**. Copy the following into it and replace `YOURBOTTOKEN` with the token you just got, and put your discord userid in replace of `YOURUSERID`. You can find your userid by mentioning yourself in any chat, and adding a backslash (\) in front of the @. For example: `\@BillyBob#1234` will output something like `\@<12345678901234567>` in which case `12345678901234567` would be what you put in OwnerID. Change `!!` to the prefix you want for commands:
 
     [Credentials]
