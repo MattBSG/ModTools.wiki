@@ -1,4 +1,4 @@
-# This has **only** been tested to work on Windows 7 sp1 and 8.1 x64.
+# This has **only** been tested to work on Windows 7 sp1, 8.1, and 10 x64.
 ## Absolutely no support is given for using this repository, and you use it at your own risk
 This guide will be a combination of items that will need to be manually downloaded/installed and items that will be installed with a batch script.
 
