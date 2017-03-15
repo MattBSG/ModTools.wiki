@@ -24,6 +24,6 @@ Navigate to your bot's directory and find `/config/options.txt`. **It should be 
 
     [Chat]
     CommandPrefix = !!
-Go to the bot's main directory again, and goto `automod/constants.py` and open it with a code editor. add the following line to a new line the top of the file, replacing `YOURBOTUSER` to the bot's user id. You can find your bot's id at [the application page](https://discordapp.com/developers/applications/me) by clicking on the bot app there, then copying the "Client ID".
+Go to the bot's main directory again, and goto `automod/constants.py` and open it with a code editor. Add the following line to a new line the top of the file, replacing `YOURBOTUSER` to the bot's user id. You can find your bot's id at [the application page](https://discordapp.com/developers/applications/me) by clicking on the bot app there, then copying the "Client ID".
 
     BOT_USER_ACCOUNT = YOURBOTUSER
