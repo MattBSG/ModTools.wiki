@@ -1,5 +1,5 @@
 ### Commands for the bot
-**All commands must start with the command prefix you set for the bot and by default its `!!`; if its something else, change the !! to the correct one in the commands below. ie `!!kick`**.
+**All commands must start with the command prefix you set for the bot and by default its `!!` (AutoMod uses this); if its something else, change the !! to the correct one in the commands below. ie `!!kick` could change to `*kick` if the bot's prefix is `*`**.
 
 ***
 All placeholder text is in brackets; normal brackets(`[]`) means that info is required, curly(`{}`) means that info is optional. Reasons are _not_ required for moderator actions, just don't add it to your message if you are not going to use them. For example: `!!ban @jjMadden`. When given an option of + or - or true or false, use one, ie `!!ignore + #[channel]` will add the channel to the ignored list and `!!ignore - #[channel]` will remove it.
