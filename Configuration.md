@@ -1,5 +1,5 @@
 ### Setting up the bot config
-So now that we are this far, we need a bot account for ModTools to log into.
+So now that we are this far, we need a bot account for ModTools to log into. **Note:** You only need to follow these directions if you *did not* use the autoinstaller or the autoinstaller failed.
 
 Go to https://discordapp.com/developers/applications/me and select "New Application"
 
