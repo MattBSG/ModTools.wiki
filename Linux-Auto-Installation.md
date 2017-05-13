@@ -16,4 +16,4 @@ Awesome, so now that that is done, we need to run the installer:
     ./linux-installer.sh
 A prompt will come up asking if you want to install ModTools. Enter `y` then press enter. The program will now start to install itself. After this process completes the bot is installed with all its dependencies.
 
-ModTools is now installed and ready to be booted. See [Setting up the bot config](https://github.com/MattBSG/ModTools/wiki/Manual-Installation-Instructions#setting-up-the-bot-config) and [Starting the bot](https://github.com/MattBSG/ModTools/wiki/Manual-Installation-Instructions#starting-the-bot) for more information.
+ModTools is now installed and ready to be booted. See [Setting up the bot config](https://github.com/MattBSG/ModTools/wiki/Configuration) and [Starting the bot](https://github.com/MattBSG/ModTools/wiki/FAQ#adding-your-bot-to-a-server) for more information.
