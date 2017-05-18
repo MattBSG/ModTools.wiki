@@ -59,7 +59,7 @@ All placeholder text is in brackets; normal brackets(`[]`) means that info is re
 
 * `!!servers`: List all servers the bot is on.
 * `!!blserver`: Blacklists a server from the bot joining. Usage: `!!blserver [server ID]`
-* `!!globalban`: Bans a specified user on all servers the bot is present on; **USE CAUTION WITH THIS**. Usage: `!!globalban [userID] [reason (no quotation marks)]`
+* `!!globalban`: Bans a specified user on all servers the bot is present both currently, and any it joins later; **USE CAUTION WITH THIS**. Usage: `!!globalban [userID] [reason (no quotation marks)]`
 * `!!shutdown`: Power off the bot. Will need to be restarted from shell.
 * `!!remind`: Send a reminder message to all servers who have not registered.
 * `!!changename`: Changes the name of the bot. Usage: `!!changename ["Name"]
