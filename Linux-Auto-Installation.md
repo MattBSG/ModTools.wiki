@@ -8,12 +8,12 @@
 First off, we need to get the repository from github:
 
     apt-get install git -y
-    git clone https://github.com/MattBSG/ModTools.git ~/ModTools -b master
+    git clone https://github.com/MattBSG/ModTools.git -b master
 Awesome, so now that that is done, we need to run the installer:
 
     cd ModTools
     chmod +x linux-installer.sh
     ./linux-installer.sh
-A prompt will come up asking if you want to install ModTools. Enter `y` then press enter. The program will now start to install itself. After this process completes the bot is installed with all its dependencies.
+After this process completes the bot is installed with all its dependencies.
 
 ModTools is now installed and ready to be booted. See [Setting up the bot config](https://github.com/MattBSG/ModTools/wiki/Configuration) and [Starting the bot](https://github.com/MattBSG/ModTools/wiki/FAQ#adding-your-bot-to-a-server) for more information.
