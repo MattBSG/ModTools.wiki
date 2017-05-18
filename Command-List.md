@@ -63,6 +63,6 @@ All placeholder text is in brackets; normal brackets(`[]`) means that info is re
 * `!!shutdown`: Power off the bot. Will need to be restarted from shell.
 * `!!remind`: Send a reminder message to all servers who have not registered.
 * `!!changename`: Changes the name of the bot. Usage: `!!changename ["Name"]
-* `!!avatar`: Changes the avatar of the bot. Usage: `!!avatar ["link to image"]
+* `!!setavatar`: Changes the avatar of the bot. Usage: `!!avatar ["link to image"]
 * `!!lurk`: Force the bot to idle and not respond to messages or log events on the server the command was used (Aka making it a vegetable). **There is no reversal unless you delete the server's config**.
 * `!!eval`: Send the bot input command and get a response/output (Usually for testing code). Usage: `!!eval ["eval string"]
