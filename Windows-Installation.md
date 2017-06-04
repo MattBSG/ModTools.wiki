@@ -2,7 +2,7 @@
 ## Absolutely no support is given for using this repository, and you use it at your own risk
 This guide will be a combination of items that will need to be manually downloaded/installed and items that will be installed with a batch script.
 
-## Installation:
+## Installing Dependencies:
 ### First, we need to ensure you have the proper copy of python, so based on your system architecture please select the correct copy of Python 3.5
 
 64 bit:
