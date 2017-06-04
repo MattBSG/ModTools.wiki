@@ -5,3 +5,8 @@ If you see a global ban in your serverlog, do not worry. A global ban is where a
 Replace `CLIENTID` in this link with the client id on your [application page](https://discordapp.com/developers/applications/me) then paste it in your web browser: `https://discordapp.com/oauth2/authorize?client_id=CLIENTID&scope=bot&permissions=536345663`
 
 **Note**: You must have "Manage Server" permission to add a bot account to a server
+
+## Tokens
+A token represents a message. One token = one message. The token reset time is how long until a user's tokens are set back to the set token amount.
+
+Example: Tokens = 4 and Token reset time = 5. A user can send 4 messages every 5 seconds. If this limit is exceeded and ratelimiting is on, then the user will be rate limited and later spam flagged if they continue.
