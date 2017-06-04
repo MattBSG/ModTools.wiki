@@ -4,7 +4,7 @@ If you see a global ban in your serverlog, do not worry. A global ban is where a
 ## Adding your bot to a server
 Replace `CLIENTID` in this link with the client id on your [application page](https://discordapp.com/developers/applications/me) then paste it in your web browser: `https://discordapp.com/oauth2/authorize?client_id=CLIENTID&scope=bot&permissions=536345663`
 
-**Note**: You must have "Manage Server" permission to add a bot account to a server
+**Note**: You must have "Manage Server" permission to add a bot account to a server and the bot needs the permissions set on the oauth page to function properly.
 
 ## Tokens
 A token represents a message. One token = one message. The token reset time is how long until a user's tokens are set back to the set token amount.
