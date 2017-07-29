@@ -65,4 +65,4 @@ All placeholder text is in brackets; normal brackets(`[]`) means that info is re
 * `!!changename`: Changes the name of the bot. Usage: `!!changename ["Name"]
 * `!!setavatar`: Changes the avatar of the bot. Usage: `!!avatar ["link to image"]
 * `!!lurk`: Force the bot to idle and not respond to messages or log events on the server the command was used (Aka making it a vegetable). **There is no reversal unless you delete the server's config**.
-* `!!eval` / `!!exec`: Send the bot input command and get a response/output (Usually for testing code). Usage: `!!eval ["eval string"]
+* `!!eval` / `!!exec`: Send the bot input command and get a response/output (Usually for testing code). Usage: `!!eval ["eval string"]`
