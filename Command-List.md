@@ -56,13 +56,13 @@ All placeholder text is in brackets; normal brackets(`[]`) means that info is re
 
 ## Commands for bot owner
 * `!!dropdeadbeats`: Leave all servers that have not registered their bot
-
 * `!!servers`: List all servers the bot is on.
 * `!!blserver`: Blacklists a server from the bot joining. Usage: `!!blserver [server ID]`
-* `!!globalban`: Bans a specified user on all servers the bot is present both currently, and any it joins later; **USE CAUTION WITH THIS**. Usage: `!!globalban [userID] [reason (no quotation marks)]`
+* `!!globalban`: Bans a specified user on all servers the bot is present in both currently, and in the future; **USE EXTREME CAUTION WITH THIS, IT CAN CAUSE DAMAGE**. Usage: `!!globalban [userID] [reason]`
+* `!!massglobalban`: Bans a specified list of users from all servers the bot is present in both currently, and in the future; **USE EXTREME CAUTION WITH THIS, IT CAN CAUSE DAMAGE**. Usage: `!!massglobalban "[reason. (use quotes)]" id1, id2, id3` etc
 * `!!shutdown`: Power off the bot. Will need to be restarted from shell.
 * `!!remind`: Send a reminder message to all servers who have not registered.
 * `!!changename`: Changes the name of the bot. Usage: `!!changename ["Name"]
 * `!!setavatar`: Changes the avatar of the bot. Usage: `!!avatar ["link to image"]
 * `!!lurk`: Force the bot to idle and not respond to messages or log events on the server the command was used (Aka making it a vegetable). **There is no reversal unless you delete the server's config**.
-* `!!eval`: Send the bot input command and get a response/output (Usually for testing code). Usage: `!!eval ["eval string"]
+* `!!eval` / `!!exec`: Send the bot input command and get a response/output (Usually for testing code). Usage: `!!eval ["eval string"]
