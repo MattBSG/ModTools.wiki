@@ -9,7 +9,7 @@ First we need to get the dependencies for the bot. So lets install those:
 
     sudo add-apt-repository ppa:fkrull/deadsnakes -y
     sudo add-apt-repository ppa:mc3man/trusty-media -y
-    apt-get update
+    sudo apt-get update
     sudo apt-get upgrade -y
 Lets get everything ready to go for the modules:
 
