@@ -13,7 +13,7 @@ First we need to get the dependencies for the bot. So lets install those:
     sudo apt-get upgrade -y
 Lets get everything ready to go for the modules:
 
-    sudo apt-get install git python3.5 python3.5-dev unzip zlib1g-dev libjpeg8-dev -y
+    sudo apt-get install git python3.5 python3.5-dev unzip zlib1g-dev libjpeg8-dev gcc -y
     wget https://bootstrap.pypa.io/get-pip.py
     sudo python3.5 get-pip.py 
 Now that we have the required dependencies to continue, we need to install the python modules AutoMod needs to run:
@@ -30,7 +30,6 @@ Next we need to clone the repository into the working directory and move into it
 
     git clone https://github.com/MattBSG/ModTools.git ~/ModTools -b master
     cd ~/ModTools
-    rm -rfv python-slugify
 ### Configurating the bot
 Information on configuring your bot can be found on the [configuration page](https://github.com/MattBSG/ModTools/wiki/Configuration).
 ### Starting the bot
